@@ -1,0 +1,165 @@
+Screen {
+    background: $background;
+}
+
+#workspace {
+    layout: horizontal;
+    overflow-x: hidden;
+}
+
+#left-pane {
+    width: 31%;
+    min-width: 27;
+    max-width: 37;
+    border-right: solid $primary;
+    background: $surface;
+    padding: 1;
+    scrollbar-size-vertical: 1;
+}
+
+.section-title {
+    color: $primary;
+    text-style: bold;
+}
+
+#function {
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#settings {
+    height: auto;
+}
+
+.setting-row {
+    height: 1;
+}
+
+.setting-row Label {
+    width: 15;
+}
+
+.setting-input {
+    width: 1fr;
+    height: 1;
+    border: none;
+    padding: 0 1;
+    background: $background;
+}
+
+.setting-input:focus {
+    border: none;
+    background: $primary 20%;
+}
+
+.setting-input.invalid {
+    background: $error 25%;
+    color: $error;
+}
+
+#parameters {
+    height: auto;
+    color: $text-muted;
+}
+
+#settings-error {
+    height: auto;
+    color: $error;
+}
+
+#reset-settings {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+#actions-row {
+    height: 3;
+    margin-bottom: 1;
+}
+
+#actions-row Button {
+    width: 1fr;
+    min-width: 7;
+}
+
+#start {
+    margin-right: 1;
+}
+
+#metrics {
+    height: auto;
+}
+
+#status {
+    margin-top: 1;
+    height: auto;
+    border-left: solid $secondary;
+    padding-left: 1;
+    color: $text-muted;
+}
+
+#status.running {
+    border-left: solid $warning;
+    color: $warning;
+}
+
+#status.success {
+    border-left: solid $success;
+    color: $success;
+}
+
+#status.error {
+    border-left: solid $error;
+    color: $error;
+}
+
+#right-pane {
+    width: 1fr;
+    background: $surface;
+}
+
+#charts {
+    height: 2fr;
+    min-height: 12;
+    border-bottom: solid $secondary;
+    padding: 0 1 1 1;
+}
+
+#charts ContentSwitcher, #charts TabPane {
+    height: 1fr;
+}
+
+#comparison-plots {
+    height: 1fr;
+}
+
+#log-box {
+    height: 1fr;
+    min-height: 6;
+    padding: 0 1 1 1;
+}
+
+#log {
+    height: 1fr;
+    margin-top: 1;
+    padding: 0 1;
+    background: $background;
+    scrollbar-size-vertical: 1;
+}
+
+.compact #workspace {
+    layout: vertical;
+}
+
+.compact #left-pane {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: solid $primary;
+}
+
+.compact #right-pane {
+    width: 100%;
+    height: 27;
+}
